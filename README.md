@@ -2,7 +2,7 @@
 
 An interactive, dark-themed **Ecommerce Sales Analysis Dashboard** built in **Microsoft Excel** to track revenue, profitability, regional performance, and year-over-year (YoY) growth.
 
-<img width="1074" height="561" alt="Screenshot 2026-11-27 222644" src="https://github.com" />
+![Dashboard Preview](Screenshot%202026-11-27%20222644.png)
 
 ## 🎯 Project Objective
 To transform raw ecommerce transaction data into an executive-ready interactive dashboard that enables quick business decision-making across years, regions, and customer segments.
